@@ -12,8 +12,8 @@ a custom flag that would deduct the weight of the product from the fitness, but 
 substantial enough change for the fitness metric to pursue.
 
 I then implemented roulette wheel and tournament selection. For roulette selection, the number of times
-an individual should appear in the selection wheel is calculated as ⌊(Individual F itness/M ax F itness) ∗
-P opulation Size⌋. The individual’s row ID is added that many times to a list, which is then shuffled and
+an individual should appear in the selection wheel is calculated as the floor of (Individual Fitness/Max Fitness) ∗
+Population Size. The individual’s row ID is added that many times to a list, which is then shuffled and
 selected from popsize times. The rows corresponding to the selected IDs are copied into a new dataframe
 and is returned. For tournament selection, a random sample of rows of size tournament size is selected,
 where a copy of the individual with the top fitness from that selection makes it into the final pool of parents.
